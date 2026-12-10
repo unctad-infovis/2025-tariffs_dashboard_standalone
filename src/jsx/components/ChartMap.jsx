@@ -390,10 +390,10 @@ function ChartMap({
           visible: false
         },
         // Using the function to create mapline series
-        createMaplineSeries('dash_borders', processTopoObject(topology, 'dashed-borders'), 'Dash'),
-        createMaplineSeries('dot_borders', processTopoObject(topology, 'dotted-borders'), 'Dot'),
-        createMaplineSeries('dash_dot_borders', processTopoObject(topology, 'plain-borders'), 'DashDot'),
         createMaplineSeries('solid_borders', processTopoObject(topology, 'plain-borders'), 'Solid'),
+        createMaplineSeries('dash_dot_borders', processTopoObject(topology, 'dash-dotted-borders'), 'DashDot'),
+        createMaplineSeries('dot_borders', processTopoObject(topology, 'dotted-borders'), 'Dot'),
+        createMaplineSeries('dash_borders', processTopoObject(topology, 'dashed-borders'), 'Dash'),
         {
           animation: {
             duration: 600,
